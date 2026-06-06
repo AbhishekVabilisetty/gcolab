@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.12.0+cpu
+transformers==4.57.3
+sentencepiece==0.2.1
+safetensors==0.7.0
+paddlepaddle==3.3.1
+paddleocr==3.6.0
+opencv-contrib-python==4.10.0.84
+Pillow==12.2.0
+numpy==2.3.5
+jiwer==4.0.0
+datasets==4.4.1
+accelerate==1.12.0

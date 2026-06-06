@@ -1,0 +1,8 @@
+torch
+transformers==4.57.3
+sentencepiece==0.2.1
+safetensors==0.7.0
+Pillow==12.2.0
+numpy==2.3.5
+jiwer==4.0.0
+accelerate==1.12.0

@@ -1,0 +1,40 @@
+{
+  "source_dataset": "C:/Users/vabil/Downloads/SMHD-forms/SMHD-forms/English-0160-0243",
+  "output": "data/smhd_lines",
+  "work_output": "outputs/smhd_line_dataset_detection",
+  "seed": 42,
+  "rotation_clockwise": 0,
+  "mismatch_policy": "skip-page",
+  "source_pages_found": 84,
+  "source_pages_used": 84,
+  "exported_lines": 918,
+  "mismatch_pages": 31,
+  "pages_manifest": "data/smhd_lines/pages.csv",
+  "mismatch_review": "data/smhd_lines/mismatch_review.csv",
+  "splits": [
+    {
+      "split": "train",
+      "pages": 59,
+      "lines": 675,
+      "metadata": "data/smhd_lines/train/metadata.csv",
+      "images": "data/smhd_lines/train/images",
+      "ground_truth": "data/smhd_lines/train/ground_truth"
+    },
+    {
+      "split": "validation",
+      "pages": 13,
+      "lines": 169,
+      "metadata": "data/smhd_lines/validation/metadata.csv",
+      "images": "data/smhd_lines/validation/images",
+      "ground_truth": "data/smhd_lines/validation/ground_truth"
+    },
+    {
+      "split": "test",
+      "pages": 12,
+      "lines": 74,
+      "metadata": "data/smhd_lines/test/metadata.csv",
+      "images": "data/smhd_lines/test/images",
+      "ground_truth": "data/smhd_lines/test/ground_truth"
+    }
+  ]
+}

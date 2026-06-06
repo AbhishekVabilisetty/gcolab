@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+models/*/model.safetensors
+models/*/model/model.safetensors
+models/*/checkpoint-*/
+data/smhd_lines_smoke/
+outputs/
